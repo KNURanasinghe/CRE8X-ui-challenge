@@ -1,3 +1,6 @@
+import 'package:cre8x_ui/Screens/explore.dart';
+import 'package:cre8x_ui/Screens/impact.dart';
+import 'package:cre8x_ui/Screens/profile.dart';
 import 'package:cre8x_ui/Screens/splash_screen.dart';
 import 'package:flutter/material.dart';
 
@@ -12,6 +15,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'CRE8X UI',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
